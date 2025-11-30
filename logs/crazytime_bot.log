@@ -1,0 +1,386 @@
+
+
+2025-11-30 22:01:58,465 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:01:58,465 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:02:05,845 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 22:02:05,845 - data_feeds.rounds_buffer - INFO - RoundsBuffer initialized with max_size=1000
+2025-11-30 22:02:05,846 - storage.sqlite_db - INFO - Database tables created
+2025-11-30 22:02:05,846 - __main__ - INFO - Loaded 0 historical rounds
+2025-11-30 22:02:05,864 - browser_session_capturer - INFO - Browser extension server started on port 8765
+2025-11-30 22:02:05,864 - browser_session_capturer - INFO - Install browser extension and it will send data here
+2025-11-30 22:02:08,470 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:02:08,470 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:02:18,474 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:02:18,474 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:02:28,485 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:02:28,485 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:02:38,493 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:02:38,493 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:02:48,507 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:02:48,507 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:02:58,506 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:02:58,506 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:03:08,516 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:03:08,516 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:03:18,527 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:03:18,527 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:03:28,544 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:03:28,544 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:03:38,934 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:03:38,934 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:03:48,954 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:03:48,954 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:03:58,958 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:03:58,958 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:04:08,959 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:04:08,959 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:04:18,970 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:04:18,970 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:04:28,973 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:04:28,973 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:04:38,975 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:04:38,975 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:04:48,983 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:04:48,983 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:04:58,998 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:04:58,998 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:05:09,033 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:05:09,033 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:05:19,016 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:05:19,016 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:05:29,027 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:05:29,027 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:05:39,031 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:05:39,031 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:05:49,042 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:05:49,042 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:05:59,053 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:05:59,053 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:06:09,073 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:06:09,073 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:06:19,074 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:06:19,074 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:06:29,084 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:06:29,085 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:06:39,090 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:06:39,091 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:06:49,092 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:06:49,092 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:06:59,104 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:06:59,104 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:07:09,133 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:07:09,133 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:07:19,172 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:07:19,172 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:07:29,137 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:07:29,137 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:07:39,151 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:07:39,151 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:07:49,196 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:07:49,196 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:07:59,162 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:07:59,162 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:08:09,172 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:08:09,173 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:08:19,172 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:08:19,172 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:08:29,184 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:08:29,184 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:08:39,190 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:08:39,190 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:08:49,196 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:08:49,196 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:08:59,208 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:08:59,208 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:09:09,225 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:09:09,225 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:09:19,220 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:09:19,220 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:09:29,236 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:09:29,236 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:09:39,245 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:09:39,245 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:09:49,257 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:09:49,258 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:09:59,272 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:09:59,272 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:10:09,285 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:10:09,285 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:10:19,287 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:10:19,287 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:10:29,298 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:10:29,298 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:10:39,299 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:10:39,300 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:10:49,312 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:10:49,312 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:10:59,315 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:10:59,315 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:11:09,321 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:11:09,321 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:11:19,335 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:11:19,335 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:11:29,342 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:11:29,342 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:11:39,341 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:11:39,341 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:11:49,344 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:11:49,344 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:11:59,347 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:11:59,347 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:12:09,362 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:12:09,362 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:12:19,373 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:12:19,373 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:12:29,384 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:12:29,384 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:12:39,389 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:12:39,389 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:12:49,401 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:12:49,401 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:12:59,403 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:12:59,403 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:13:09,410 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:13:09,410 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:13:19,420 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:13:19,421 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:13:29,429 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:13:29,430 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:13:39,446 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:13:39,446 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:13:49,446 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:13:49,446 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:13:59,452 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:13:59,453 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:14:09,464 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:14:09,464 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:14:19,475 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:14:19,475 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:14:29,484 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:14:29,484 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:14:39,496 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:14:39,496 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:14:49,504 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:14:49,504 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:14:59,517 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:14:59,517 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:15:09,521 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:15:09,521 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:15:19,528 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:15:19,529 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:15:29,536 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:15:29,537 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:15:39,541 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:15:39,541 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:15:49,549 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:15:49,549 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:15:59,562 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:15:59,562 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:16:09,573 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:16:09,573 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:16:19,581 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:16:19,581 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:16:29,589 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:16:29,590 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:16:39,593 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:16:39,593 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:16:49,604 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:16:49,605 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:16:59,614 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:16:59,614 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:17:09,629 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:17:09,629 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:17:19,631 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:17:19,631 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:17:29,644 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:17:29,645 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:17:39,646 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:17:39,646 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:17:49,651 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:17:49,651 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:17:59,654 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:17:59,655 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:18:09,670 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:18:09,670 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:18:19,676 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:18:19,677 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:18:29,686 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:18:29,686 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:18:39,699 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:18:39,699 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:18:49,704 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:18:49,704 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:18:59,719 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:18:59,719 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:19:09,721 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:19:09,722 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:19:19,722 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:19:19,722 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:19:29,722 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:19:29,722 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:19:39,736 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:19:39,737 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:19:49,749 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:19:49,749 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:19:59,761 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:19:59,761 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:20:09,768 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:20:09,768 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:20:19,784 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:20:19,784 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:20:29,797 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:20:29,798 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:20:39,802 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:20:39,802 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:20:49,818 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:20:49,819 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:20:59,834 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:20:59,835 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:21:09,834 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:21:09,834 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:21:19,844 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:21:19,844 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:21:29,853 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:21:29,853 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:21:39,855 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:21:39,855 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:21:49,857 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:21:49,857 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:21:59,867 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:21:59,867 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:22:09,867 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:22:09,867 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:22:19,872 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:22:19,872 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:22:29,887 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:22:29,887 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:22:39,898 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:22:39,899 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:22:49,900 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:22:49,900 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:22:59,905 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:22:59,905 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:23:09,910 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:23:09,911 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:23:19,924 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:23:19,924 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:23:29,930 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:23:29,930 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:23:39,942 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:23:39,943 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:23:49,943 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:23:49,943 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:23:59,945 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:23:59,945 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:24:09,949 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:24:09,950 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:24:19,959 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:24:19,959 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:24:29,971 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:24:29,971 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:24:39,986 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:24:39,986 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:24:49,995 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:24:49,996 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:25:00,003 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:25:00,003 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:25:11,199 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:25:11,199 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:25:21,203 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:25:21,203 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:25:31,211 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:25:31,211 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:25:41,214 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:25:41,214 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:25:51,220 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:25:51,220 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:26:01,225 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:26:01,225 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:26:11,226 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:26:11,227 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:26:21,241 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:26:21,241 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:26:31,247 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:26:31,247 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:26:41,246 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:26:41,246 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:26:51,250 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:26:51,250 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:27:01,260 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:27:01,260 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:27:11,265 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:27:11,265 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:27:21,275 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:27:21,275 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:27:31,281 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:27:31,281 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:27:41,293 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:27:41,294 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:27:51,304 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:27:51,305 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:28:01,317 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:28:01,318 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:28:11,330 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:28:11,330 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:28:21,330 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:28:21,330 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:28:31,339 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:28:31,339 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:28:41,345 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:28:41,345 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:28:51,345 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:28:51,345 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:29:01,355 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:29:01,355 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:29:03,025 - browser_session_capturer - INFO - Server stopped
+2025-11-30 22:29:03,027 - storage.sqlite_db - INFO - Database connection closed
+2025-11-30 22:29:11,356 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:29:11,356 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:29:21,358 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:29:21,359 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:29:31,372 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:29:31,373 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:29:41,389 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:29:41,389 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:29:51,389 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:29:51,389 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:30:01,390 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:30:01,390 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:30:11,394 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:30:11,394 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:30:21,401 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:30:21,401 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:30:31,403 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:30:31,403 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:30:41,411 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:30:41,411 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:30:51,423 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:30:51,423 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:31:01,430 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:31:01,430 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:31:11,441 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:31:11,442 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:31:21,456 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:31:21,456 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:31:31,463 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:31:31,463 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:31:41,466 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:31:41,466 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:31:51,473 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:31:51,473 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:32:01,485 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:32:01,485 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:32:11,494 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:32:11,494 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:32:21,508 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:32:21,508 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:32:31,513 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:32:31,513 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:32:41,513 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:32:41,513 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:32:51,523 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:32:51,524 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:33:01,528 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:33:01,528 - __main__ - INFO - Test/ping received from browser
+2025-11-30 22:33:11,542 - browser_session_capturer - INFO - Received: ping
+2025-11-30 22:33:11,542 - __main__ - INFO - Test/ping received from browser

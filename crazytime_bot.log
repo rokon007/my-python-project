@@ -1,0 +1,63 @@
+2025-11-30 01:22:58,613 - __main__ - INFO - Starting Crazy Time Analyzer Bot...
+2025-11-30 01:22:58,624 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 01:22:58,957 - storage.sqlite_db - INFO - Database tables created
+2025-11-30 01:22:58,957 - __main__ - INFO - Database initialized successfully
+2025-11-30 01:22:58,957 - __main__ - ERROR - Initialization failed: name 'CacheManager' is not defined
+2025-11-30 01:22:58,957 - __main__ - ERROR - Failed to initialize application
+2025-11-30 01:25:47,047 - __main__ - INFO - Starting Crazy Time Analyzer Bot...
+2025-11-30 01:25:47,048 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 01:25:47,049 - storage.sqlite_db - INFO - Database tables created
+2025-11-30 01:25:47,049 - __main__ - INFO - Database initialized successfully
+2025-11-30 01:25:47,049 - __main__ - WARNING - Telegram notifier not configured: name 'TelegramNotifier' is not defined
+2025-11-30 01:25:48,043 - __main__ - INFO - Application started successfully
+2025-11-30 01:42:19,959 - __main__ - INFO - Starting Crazy Time Analyzer Bot...
+2025-11-30 01:42:19,960 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 01:42:19,961 - storage.sqlite_db - INFO - Database tables created
+2025-11-30 01:42:19,961 - __main__ - INFO - Database initialized successfully
+2025-11-30 01:42:19,961 - __main__ - WARNING - Telegram notifier not configured: name 'TelegramNotifier' is not defined
+2025-11-30 01:42:20,351 - __main__ - INFO - Application started successfully
+2025-11-30 02:36:50,880 - __main__ - INFO - Starting Crazy Time Analyzer Bot...
+2025-11-30 02:36:50,882 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 02:36:50,883 - storage.sqlite_db - INFO - Database tables created
+2025-11-30 02:36:50,883 - __main__ - INFO - Database initialized successfully
+2025-11-30 02:36:50,883 - __main__ - INFO - Cache initialized successfully
+2025-11-30 02:36:50,883 - __main__ - WARNING - Telegram notifier not configured: name 'TelegramNotifier' is not defined
+2025-11-30 02:36:50,900 - data_feeds.rounds_buffer - INFO - RoundsBuffer initialized with max_size=1000
+2025-11-30 02:36:50,900 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 02:36:51,347 - __main__ - INFO - Application started successfully
+2025-11-30 02:44:40,629 - __main__ - INFO - Starting Crazy Time Analyzer Bot...
+2025-11-30 02:44:40,630 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 02:44:40,631 - storage.sqlite_db - INFO - Database tables created
+2025-11-30 02:44:40,631 - __main__ - INFO - Database initialized successfully
+2025-11-30 02:44:40,631 - __main__ - INFO - Cache initialized successfully
+2025-11-30 02:44:40,631 - __main__ - WARNING - Telegram notifier not configured: name 'TelegramNotifier' is not defined
+2025-11-30 02:44:40,647 - data_feeds.rounds_buffer - INFO - RoundsBuffer initialized with max_size=1000
+2025-11-30 02:44:40,647 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 02:44:40,987 - __main__ - INFO - Application started successfully
+2025-11-30 11:25:09,092 - __main__ - INFO - Starting Crazy Time Analyzer Bot...
+2025-11-30 11:25:09,097 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 11:25:09,109 - storage.sqlite_db - INFO - Database tables created
+2025-11-30 11:25:09,109 - __main__ - INFO - Database initialized successfully
+2025-11-30 11:25:09,109 - __main__ - INFO - Cache initialized successfully
+2025-11-30 11:25:09,109 - __main__ - WARNING - Telegram notifier not configured: name 'TelegramNotifier' is not defined
+2025-11-30 11:25:09,239 - data_feeds.rounds_buffer - INFO - RoundsBuffer initialized with max_size=1000
+2025-11-30 11:25:09,240 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 11:25:09,728 - __main__ - INFO - Application started successfully
+2025-11-30 12:17:15,138 - __main__ - INFO - Starting Crazy Time Analyzer Bot...
+2025-11-30 12:17:15,139 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 12:17:15,140 - storage.sqlite_db - INFO - Database tables created
+2025-11-30 12:17:15,140 - __main__ - INFO - Database initialized successfully
+2025-11-30 12:17:15,140 - __main__ - INFO - Cache initialized successfully
+2025-11-30 12:17:15,140 - __main__ - WARNING - Telegram notifier not configured: name 'TelegramNotifier' is not defined
+2025-11-30 12:17:15,154 - data_feeds.rounds_buffer - INFO - RoundsBuffer initialized with max_size=1000
+2025-11-30 12:17:15,155 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 12:17:15,506 - __main__ - INFO - Application started successfully
+2025-11-30 12:31:43,898 - __main__ - INFO - Starting Crazy Time Analyzer Bot...
+2025-11-30 12:31:43,899 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 12:31:43,900 - storage.sqlite_db - INFO - Database tables created
+2025-11-30 12:31:43,900 - __main__ - INFO - Database initialized successfully
+2025-11-30 12:31:43,900 - __main__ - INFO - Cache initialized successfully
+2025-11-30 12:31:43,900 - __main__ - WARNING - Telegram notifier not configured: name 'TelegramNotifier' is not defined
+2025-11-30 12:31:43,916 - data_feeds.rounds_buffer - INFO - RoundsBuffer initialized with max_size=1000
+2025-11-30 12:31:43,917 - storage.sqlite_db - INFO - Connected to database: data/crazytime.db
+2025-11-30 12:31:44,282 - __main__ - INFO - Application started successfully
